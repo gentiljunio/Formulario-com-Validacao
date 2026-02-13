@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-br">
+
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cadastro de Produto</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+
+    <div id="container">
+      <h2>Cadastro de Produto</h2>
+
+      <input type="text" id="nome" placeholder="Nome do Produto" />
+      <input type="number" id="quantidade" placeholder="Quantidade" />
+      <input type="number" id="valor" placeholder="Valor" />
+
+      <button onclick="cadastrarProduto()">
+        Cadastrar
+      </button>
+      
+      <div id="erro"></div>
+
+      <ul id="listaProdutos"></ul>
+    </div>
+
+    <script src="script.js"></script>
+
+    <footer>© 2026 Gentil Junio. Todos os direitos reservados.</footer>
+  </body>
+
+</html>
